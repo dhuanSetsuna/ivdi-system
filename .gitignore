@@ -1,0 +1,80 @@
+# CodeIgniter Framework Files
+index.php
+
+# Application Configuration Files
+app/config/database.php
+app/config/config.php
+
+# Cache and Logs
+app/cache/*
+app/logs/*
+!app/cache/index.html
+!app/logs/index.html
+
+# Uploads and User Generated Content
+assets/uploads/*
+!assets/uploads/index.html
+assets/captcha/*
+!assets/captcha/index.html
+
+# Backup Files
+files/backups/*
+!files/backups/index.html
+
+# Temporary Files
+files/updates/*
+!files/updates/index.html
+temp/
+*.tmp
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# PHP Files
+*.log
+php_errors.log
+
+# Composer
+vendor/
+composer.lock
+
+# Environment Files
+.env
+.env.local
+.env.*.local
+
+# Apache/Nginx
+.htaccess
+web.config
+
+# Database Files
+*.sql
+*.sqlite
+*.db
+
+# Installation Files
+++install/
+install.php
+MAIN
+
+# Development Files
+phpinfo.php
+test_*.php
+check_*.php
+fix_*.php
+dashboard_modern.php
+
+# Documentation
+documentation.pdf
